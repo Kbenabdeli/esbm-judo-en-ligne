@@ -1,0 +1,1 @@
+var e={};try{e=JSON.parse(localStorage.getItem(`esbm-essais`)||`{}`)}catch{}document.querySelectorAll(`.essais input`).forEach(t=>{t.checked=!!e[t.id],t.addEventListener(`change`,()=>{e[t.id]=t.checked;try{localStorage.setItem(`esbm-essais`,JSON.stringify(e))}catch{}})});
